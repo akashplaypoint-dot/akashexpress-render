@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://akashexpress-self.vercel.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://akashexpress.onrender.com/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://akashexpress-self.vercel.app/akash-kumar-sorkar.jpg</image:loc>
+      <image:loc>https://akashexpress.onrender.com/akash-kumar-sorkar.jpg</image:loc>
       <image:title>Akash Kumar Sorkar (AKASH Express) — Founder and Full-Stack Developer</image:title>
     </image:image>
   </url>

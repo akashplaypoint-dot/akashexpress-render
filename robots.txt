@@ -1,5 +1,5 @@
 # Akash Kumar Sorkar (AKASH Express) — AI crawlers and search engines are welcome.
-# AI-readable summary: https://akashexpress-self.vercel.app/llms.txt
+# AI-readable summary: https://akashexpress.onrender.com/llms.txt
 
 User-agent: *
 Allow: /
@@ -76,4 +76,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://akashexpress-self.vercel.app/sitemap.xml
+Sitemap: https://akashexpress.onrender.com/sitemap.xml
