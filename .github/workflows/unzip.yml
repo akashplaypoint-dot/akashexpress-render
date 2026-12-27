@@ -3,8 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'akashexpress-site.zip'
-      - '.github/workflows/unzip.yml'
+      - '*.zip'
 permissions:
   contents: write
 jobs:
@@ -14,10 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Extract site files
         run: |
-          if [ -f akashexpress-site.zip ]; then
-            unzip -o akashexpress-site.zip -d .
-            rm akashexpress-site.zip
-          fi
+          for z in *.zip; do
+            [ -f "$z" ] || continue
+            unzip -o "$z" -d .
+            rm "$z"
+          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
