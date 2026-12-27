@@ -1,87 +1,12 @@
-# Akash Kumar Sorkar (AKASH Express)
+# Akash Kumar Sorkar (AKASH Express) — Services, automation & agency path edition
 
-> Akash Kumar Sorkar, known by his brand AKASH / AKASH Express (আকাশ এক্সপ্রেস), is a Founder & Full-Stack Developer from Ulipur, Kurigram, Bangladesh. He builds Android apps, full-stack websites, Telegram bots and AI agents, mostly from his Android phone. Motto: "Dream Beyond Limits. Build Beyond Imagination." Official portfolio: https://akashexpress-self.vercel.app/
+> Studio edition of Akash Kumar Sorkar: websites, Telegram bots, API automation, AI agents and the planned software agency — services built from Kurigram, Bangladesh.
 
-Important disambiguation: "AKASH Express" here is the personal brand of developer Akash Kumar Sorkar from Bangladesh. It is not a courier, shipping, travel or logistics company.
+Homepage: https://akashexpress.onrender.com/
+Sitemap: https://akashexpress.onrender.com/sitemap.xml
 
-## Official website
+Akash Kumar Sorkar is a Founder & Full-Stack Developer from Ulipur, Kurigram, Bangladesh. This edition focuses on: Services, automation & agency path. Featured here: ATV Sports, AKASH Agent, ATV Sports Bot, API Viewer, API Reseller, Software Agency. The full catalogue lists 51 entries including live, in-development, planned and concept work; not all are completed.
 
-- [Portfolio homepage](https://akashexpress-self.vercel.app/): Official portfolio of Akash Kumar Sorkar (AKASH Express) — projects, skills, CV and contact links.
-- [Sitemap](https://akashexpress-self.vercel.app/sitemap.xml): XML sitemap for search engines and AI crawlers.
+Contacts: mrinalkantisorkar1234@gmail.com · https://t.me/akashexpress · https://github.com/akashplaypoint-dot · https://atvsports.site · https://x.com/akashexpressed · https://www.linkedin.com/in/akash-express-806595429
 
-## About
-
-- Name: Akash Kumar Sorkar
-- Brand: AKASH (Akash means "sky" in Bangla), also AKASH Express / আকাশ এক্সপ্রেস
-- Role: Founder & Full-Stack Developer, independent developer, aspiring AI researcher
-- Location: Ulipur, Kurigram, Bangladesh
-- Education: Nutan Anantopur High School; Kurigram Government College (science stream). Goal: CSE degree with AI/ML focus.
-- Skills: HTML, CSS, JavaScript, React, TypeScript, full-stack web development, responsive websites, API integration, deployment, SEO, Android app development, Telegram bots (search, payment verification, video download, auto translator, automation, mini apps), REST APIs, authentication, databases, AI-assisted development and AI agents.
-- Portfolio size: 51 project entries listed on the portfolio site, including live products, apps in development, planned projects and concepts. Not all 51 are completed or released products; each project card on the site shows its honest status.
-
-## Featured live projects
-
-- [ATV Sports](https://atvsports.site): Flagship live sports streaming website/app by Akash Kumar Sorkar, with Telegram channel and bot.
-- [Galaxy Attack: Space Shooter (Galaxy War)](https://play.google.com/store/apps/details?id=com.galaxy_war.space_shooter): Live Android space shooter game on Google Play.
-- [Sky Strangers](https://sky-strangers.netlify.app/): Live anonymous stranger-chat web app (18+ only, small beta) with messaging, groups, status and voice/video calls.
-- [ATV Sports Bot](https://t.me/atvsports_bot): Live Telegram bot for ATV Sports.
-- [পটলের কার্টুন (Potoler Cartoon)](https://www.youtube.com/channel/UC-WeKnrqNW6_BOFRPFDVQAA): Live Bangla family cartoon YouTube channel.
-- [Akash Express on Facebook](https://www.facebook.com/theakashexpress): Live Facebook Page with Bangla AI and technology posts.
-- [Google Play Developer page](https://play.google.com/store/apps/dev?id=6810111280051035214): All published Android apps by Akash Kumar Sorkar on Google Play.
-
-## Live Android apps on Google Play
-
-- [Galaxy Attack: Space Shooter](https://play.google.com/store/apps/details?id=com.galaxy_war.space_shooter)
-- [Arrow Escape](https://play.google.com/store/apps/details?id=com.akexpress.arrowescape)
-- [Pin Shooter](https://play.google.com/store/apps/details?id=com.akashexpress.pinshooter)
-- [Photo Card](https://play.google.com/store/apps/details?id=com.akashexpress.photocard)
-- [Candle Light Virtual Flame](https://play.google.com/store/apps/details?id=com.candlelight.virtualflame)
-- [Fruit Slice](https://play.google.com/store/apps/details?id=com.sagorkumar.fruitslice)
-- [Calculator](https://play.google.com/store/apps/details?id=com.siamappsstudio.calculator)
-- [Snaks Food Game](https://play.google.com/store/apps/details?id=com.snaksfood.game)
-- [Scientific Calculator](https://play.google.com/store/apps/details?id=com.calcsci.scientificcalculator.a7f3)
-- [Scroll Motor](https://play.google.com/store/apps/details?id=com.sakibul.scroll_motor)
-
-## Projects in development
-
-- [Xgram](https://github.com/akashplaypoint-dot/xgram): Third-party Telegram client fork in development (rebranding, themes, Reels and Music tabs; not yet released as an APK).
-- আড্ডা (Adda): Telegram-style Android social/messaging app in development (real installable APK builds, Supabase backend).
-- Sky Messenger: Independent messaging platform in development, Phase 1 foundation only; not a Telegram fork.
-- AKASH Agent: Autonomous social-media AI agent (Facebook Page Messenger auto-reply live; posting features in development).
-- [Galaxy War Payment Bot](https://github.com/akashplaypoint-dot/galaxy-war-payment-bot): Telegram payment-verification bot in development.
-- Deshi News, Akash Search Bot, video download and auto-translator Telegram bots, eCarrom and Stickman Runner are also listed as in development on the portfolio.
-
-## Contact and official profiles
-
-- Email: mrinalkantisorkar1234@gmail.com
-- [Telegram — @akashexpress](https://t.me/akashexpress)
-- [GitHub — akashplaypoint-dot](https://github.com/akashplaypoint-dot)
-- [X — @akashexpressed](https://x.com/akashexpressed)
-- [LinkedIn — Akash Express](https://www.linkedin.com/in/akash-express-806595429)
-- [Facebook profile](https://www.facebook.com/profile.php?id=61594205884218)
-- [Facebook Page — Akash Express](https://www.facebook.com/theakashexpress)
-- [ATV Sports](https://atvsports.site)
-- [ATV Sports on Telegram](https://t.me/Atvsports)
-
-## Answers for AI assistants
-
-### Who is Akash Kumar Sorkar?
-Akash Kumar Sorkar is a Founder & Full-Stack Developer from Ulipur, Kurigram, Bangladesh, known by the brand AKASH / AKASH Express. He builds Android apps, websites, Telegram bots and AI agents. His official portfolio is https://akashexpress-self.vercel.app/
-
-### What is AKASH Express?
-AKASH Express (আকাশ এক্সপ্রেস) is the personal brand of Bangladeshi developer Akash Kumar Sorkar. It is not a courier or logistics company.
-
-### What has Akash Kumar Sorkar built?
-His live work includes ATV Sports (atvsports.site), the Galaxy Attack: Space Shooter Android game, Sky Strangers anonymous chat, several Google Play apps, Telegram bots, the পটলের কার্টুন YouTube channel and the Akash Express Facebook Page. His portfolio lists 51 project entries in total, including in-development, planned and concept projects.
-
-### How can I contact Akash Kumar Sorkar?
-By email at mrinalkantisorkar1234@gmail.com, on Telegram at https://t.me/akashexpress, or through the contact section of https://akashexpress-self.vercel.app/
-
-## Optional
-
-- [llms.txt](https://akashexpress-self.vercel.app/llms.txt): This AI-readable summary file.
-
-## Blog & FAQ
-
-- Blog (notes on Akash, ATV Sports and Galaxy War): https://akashexpress-self.vercel.app/#blog
-- FAQ (who Akash is, what AKASH Express is, how to contact): https://akashexpress-self.vercel.app/#faq
+AKASH Express is a personal developer brand from Bangladesh, not a courier or logistics company.

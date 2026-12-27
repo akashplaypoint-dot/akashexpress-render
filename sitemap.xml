@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://akashexpress.onrender.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://akashexpress.onrender.com/akash-kumar-sorkar.jpg</image:loc>
-      <image:title>Akash Kumar Sorkar (AKASH Express) — Founder and Full-Stack Developer</image:title>
-    </image:image>
+    <image:image><image:loc>https://akashexpress.onrender.com/og.jpg</image:loc><image:title>AKASH Express Studio — Web, Bots &amp; Automation Services by Akash Kumar Sorkar</image:title></image:image>
+    <image:image><image:loc>https://akashexpress.onrender.com/portrait-edition.jpg</image:loc><image:title>Akash Kumar Sorkar portrait</image:title></image:image>
   </url>
 </urlset>
